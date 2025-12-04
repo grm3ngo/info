@@ -2,7 +2,7 @@
 __pycache__/
 *.py[cod]
 *$py.class
-
+python-3.13.0-amd64.exe
 # C extensions
 *.so
 
@@ -132,7 +132,3 @@ dmypy.json
 # OS
 .DS_Store
 Thumbs.db
-
-# Project specific
-addresses.json
-api_keys.txt
